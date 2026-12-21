@@ -1,0 +1,12 @@
+{
+  "json_exercises_count": 0,
+  "sqlite_exercise_count": 57,
+  "expected_reference_count": 60,
+  "delta_sqlite_vs_reference": 3,
+  "status": "count_mismatch_without_row_level_json_source",
+  "notes": [
+    "The repo contains no concrete JSON exercise records to reconcile row-by-row; default_exercises.json is empty.",
+    "No exact 3 missing exercises can be identified from the workspace files alone without an authoritative source list.",
+    "The migration must therefore preserve the 57 SQLite rows as the authoritative source and avoid auto-replacing them with JSON data."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dima-lkodem/roster.schema.json",
+  "title": "Student roster (roster.json) - schema v1",
+  "type": "object",
+  "required": ["schema_version", "students"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "students": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["student_id", "display_name", "grade"],
+        "additionalProperties": false,
+        "properties": {
+          "student_id": {"type": "string", "pattern": "^STU-[0-9A-F]{8}$"},
+          "display_name": {"type": "string", "minLength": 1, "maxLength": 30},
+          "grade": {"type": "integer", "minimum": 1, "maximum": 6},
+          "pin_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        }
+      }
+    }
+  }
+}

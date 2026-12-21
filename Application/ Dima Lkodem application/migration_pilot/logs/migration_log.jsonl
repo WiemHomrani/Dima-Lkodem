@@ -1,0 +1,79 @@
+{"table": "students", "legacy_id": 3, "new_id": "STU-59F4B64D", "display_name": "joud triki", "grade": 3}
+{"table": "modules", "legacy_id": 3, "new_id": "MOD-150ECE94", "subject": "arabic", "grade": 3}
+{"table": "modules", "legacy_id": 4, "new_id": "MOD-BCCF61E8", "subject": "arabic", "grade": 3}
+{"table": "modules", "legacy_id": 5, "new_id": "MOD-8573C002", "subject": "arabic", "grade": 3}
+{"table": "modules", "legacy_id": 6, "new_id": "MOD-42AA1A29", "subject": "arabic", "grade": 3}
+{"table": "modules", "legacy_id": 7, "new_id": "MOD-75FA495C", "subject": "french", "grade": 3}
+{"table": "modules", "legacy_id": 8, "new_id": "MOD-78C39DD4", "subject": "french", "grade": 3}
+{"table": "modules", "legacy_id": 9, "new_id": "MOD-FEBA4DE2", "subject": "french", "grade": 3}
+{"table": "modules", "legacy_id": 10, "new_id": "MOD-CE6152D2", "subject": "french", "grade": 3}
+{"table": "modules", "legacy_id": 11, "new_id": "MOD-9DB4B3CC", "subject": "mathematics", "grade": 3}
+{"table": "modules", "legacy_id": 12, "new_id": "MOD-FC954BA3", "subject": "mathematics", "grade": 3}
+{"table": "modules", "legacy_id": 13, "new_id": "MOD-33ABAF29", "subject": "mathematics", "grade": 3}
+{"table": "modules", "legacy_id": 14, "new_id": "MOD-635EC8AB", "subject": "mathematics", "grade": 3}
+{"table": "modules", "legacy_id": 15, "new_id": "MOD-EE7A05A3", "subject": "science", "grade": 3}
+{"table": "modules", "legacy_id": 16, "new_id": "MOD-3BFDE356", "subject": "science", "grade": 3}
+{"table": "modules", "legacy_id": 17, "new_id": "MOD-A386A617", "subject": "science", "grade": 3}
+{"table": "modules", "legacy_id": 18, "new_id": "MOD-43FB67B8", "subject": "science", "grade": 3}
+{"table": "modules", "legacy_id": 19, "new_id": "MOD-F1912E8B", "subject": "english", "grade": 3}
+{"table": "modules", "legacy_id": 20, "new_id": "MOD-A5E0B236", "subject": "english", "grade": 3}
+{"table": "modules", "legacy_id": 21, "new_id": "MOD-861ACA20", "subject": "english", "grade": 3}
+{"table": "modules", "legacy_id": 24, "new_id": "MOD-8D1258C1", "subject": "english", "grade": 3}
+{"table": "exercises", "legacy_id": 1, "new_id": "EX-1A3D6011", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 2, "new_id": "EX-58E36E82", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 3, "new_id": "EX-28B3FBDD", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 4, "new_id": "EX-F409961C", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 5, "new_id": "EX-694EDE0F", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 6, "new_id": "EX-1FBDFFEC", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 7, "new_id": "EX-287C59C5", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 8, "new_id": "EX-0C4C1EBA", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 9, "new_id": "EX-F7DB4BDF", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 10, "new_id": "EX-A28EC51B", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 11, "new_id": "EX-4FDF39D7", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 12, "new_id": "EX-BEAC39B5", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 13, "new_id": "EX-47DF8B06", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 14, "new_id": "EX-4D6DE32B", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 15, "new_id": "EX-98AB7A2F", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 16, "new_id": "EX-A537086C", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 17, "new_id": "EX-0014C17D", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 18, "new_id": "EX-396AD931", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 19, "new_id": "EX-4700970F", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 20, "new_id": "EX-5C4D6584", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 21, "new_id": "EX-187B077D", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 22, "new_id": "EX-FA0E787F", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 23, "new_id": "EX-66D14231", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 24, "new_id": "EX-8D302C21", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 25, "new_id": "EX-1DE03E9F", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 26, "new_id": "EX-81A889BE", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 27, "new_id": "EX-439E59A9", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 28, "new_id": "EX-FA89CA70", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 29, "new_id": "EX-9FBF2FEE", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 30, "new_id": "EX-4B8B1906", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 31, "new_id": "EX-0156081A", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 32, "new_id": "EX-FD7F35BC", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 33, "new_id": "EX-FD7A7BDC", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 34, "new_id": "EX-871BC6A4", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 35, "new_id": "EX-6F39EF02", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 36, "new_id": "EX-1490CDDB", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 37, "new_id": "EX-65A0BEFF", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 38, "new_id": "EX-AABF7B92", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 39, "new_id": "EX-40442FA8", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 40, "new_id": "EX-FC515BFE", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 41, "new_id": "EX-2DFC87A1", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 42, "new_id": "EX-39E49883", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 43, "new_id": "EX-8AD31197", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 44, "new_id": "EX-5C90078B", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 45, "new_id": "EX-C01930FA", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 46, "new_id": "EX-8A2B1AD8", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 47, "new_id": "EX-64DC414A", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 48, "new_id": "EX-6B78CFCF", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 49, "new_id": "EX-67E1AFEB", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 50, "new_id": "EX-DDF3E7E0", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 51, "new_id": "EX-837F9D81", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 52, "new_id": "EX-D0A73CFB", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 53, "new_id": "EX-B9AD19D9", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 54, "new_id": "EX-30547959", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 55, "new_id": "EX-9B6FB3C4", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 56, "new_id": "EX-40FC428B", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"table": "exercises", "legacy_id": 57, "new_id": "EX-1851F35A", "type": "mcq_single", "correct_answer": 0, "points": 1, "audio_feedback_path": null}
+{"status": "already_migrated", "counts": {"students": 1, "modules": 20, "exercises": 57}}

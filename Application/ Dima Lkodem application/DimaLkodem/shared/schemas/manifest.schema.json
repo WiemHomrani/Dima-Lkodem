@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dima-lkodem/manifest.schema.json",
+  "title": "Content package manifest (manifest.json) - schema v1",
+  "type": "object",
+  "required": ["schema_version", "min_reader_version", "package_id", "package_version", "created_at", "modules", "files"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "min_reader_version": {"type": "integer", "minimum": 1},
+    "package_id": {"type": "string", "pattern": "^PKG-[0-9A-F]{8}$"},
+    "package_version": {"type": "integer", "minimum": 1},
+    "created_at": {"type": "string"},
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["module_id", "subject", "grade", "title", "path"],
+        "additionalProperties": false,
+        "properties": {
+          "module_id": {"type": "string", "pattern": "^MOD-[0-9A-F]{8}$"},
+          "subject": {"type": "string"},
+          "grade": {"type": "integer"},
+          "title": {"type": "string"},
+          "path": {"type": "string"}
+        }
+      }
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "size", "sha256", "kind"],
+        "additionalProperties": false,
+        "properties": {
+          "path": {"type": "string"},
+          "size": {"type": "integer", "minimum": 0},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "kind": {"enum": ["module", "image", "audio", "text_bitmap", "roster"]}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dima-lkodem/module.schema.json",
+  "title": "Module file (module.json) - schema v1",
+  "type": "object",
+  "required": ["schema_version", "module_id", "subject", "grade", "title", "module_version", "exercises"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "module_id": {"type": "string", "pattern": "^MOD-[0-9A-F]{8}$"},
+    "subject": {"enum": ["arabic", "french", "mathematics", "science", "english"]},
+    "grade": {"type": "integer", "minimum": 1, "maximum": 6},
+    "title": {"type": "string", "minLength": 1, "maxLength": 80},
+    "description": {"type": "string", "maxLength": 300},
+    "module_version": {"type": "integer", "minimum": 1},
+    "arabic_render": {
+      "type": "object",
+      "required": ["title"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {"$ref": "#/$defs/text_bitmap_ref"}
+      }
+    },
+    "exercises": {"type": "array", "items": {"$ref": "#/$defs/exercise"}}
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"subject": {"enum": ["mathematics", "science"]}},
+        "required": ["subject"]
+      },
+      "then": {"required": ["arabic_render"]}
+    }
+  ],
+  "$defs": {
+    "media_path": {"type": "string", "pattern": "^[A-Za-z0-9_ -]+(/[A-Za-z0-9_ -]+)*/[A-Za-z0-9_ -]+\\.[A-Za-z0-9]+$"},
+    "text_bitmap_ref": {
+      "type": "object",
+      "required": ["file", "offset"],
+      "additionalProperties": false,
+      "properties": {
+        "file": {"$ref": "#/$defs/media_path"},
+        "offset": {"type": "integer", "minimum": 0}
+      }
+    },
+    "exercise": {
+      "type": "object",
+      "required": ["exercise_id", "module_id", "subject", "grade", "title", "question", "type", "options", "correct_answer", "points"],
+      "additionalProperties": false,
+      "properties": {
+        "exercise_id": {"type": "string", "pattern": "^EX-[0-9A-F]{8}$"},
+        "module_id": {"type": "string", "pattern": "^MOD-[0-9A-F]{8}$"},
+        "subject": {"enum": ["arabic", "french", "mathematics", "science", "english"]},
+        "grade": {"type": "integer", "minimum": 1, "maximum": 6},
+        "title": {"type": "string", "minLength": 1, "maxLength": 80},
+        "question": {"type": "string", "minLength": 1, "maxLength": 300},
+        "type": {"enum": ["mcq_single"]},
+        "options": {
+          "type": "array", "minItems": 2, "maxItems": 4,
+          "items": {
+            "type": "object", "required": ["text"], "additionalProperties": false,
+            "properties": {
+              "text": {"type": "string", "minLength": 1, "maxLength": 80},
+              "audio": {"$ref": "#/$defs/media_path"}
+            }
+          }
+        },
+        "correct_answer": {"type": "integer", "minimum": 0, "maximum": 3},
+        "points": {"type": "integer", "minimum": 1, "maximum": 100},
+        "explanation": {"type": "string", "maxLength": 300},
+        "arabic_render": {
+          "type": "object",
+          "required": ["question", "options"],
+          "additionalProperties": false,
+          "properties": {
+            "question": {"$ref": "#/$defs/text_bitmap_ref"},
+            "options": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 4,
+              "items": {"$ref": "#/$defs/text_bitmap_ref"}
+            }
+          }
+        },
+        "image": {"$ref": "#/$defs/media_path"},
+        "question_audio": {"$ref": "#/$defs/media_path"},
+        "feedback_correct_audio": {"$ref": "#/$defs/media_path"},
+        "feedback_wrong_audio": {"$ref": "#/$defs/media_path"}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"subject": {"enum": ["mathematics", "science"]}},
+            "required": ["subject"]
+          },
+          "then": {"required": ["arabic_render"]}
+        }
+      ]
+    }
+  }
+}

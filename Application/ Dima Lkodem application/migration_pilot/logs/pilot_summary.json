@@ -1,0 +1,44 @@
+{
+  "source_db": "C:\\Users\\wiemh\\OneDrive\\Desktop\\DimaLkodem\\data\\rurall​​earn.db",
+  "copy_db": "C:\\Users\\wiemh\\OneDrive\\Desktop\\DimaLkodem\\migration_pilot\\legacy\\legacy_copy.db",
+  "target_db": "C:\\Users\\wiemh\\OneDrive\\Desktop\\DimaLkodem\\migration_pilot\\target\\pilot_target.db",
+  "counts": {
+    "students": 1,
+    "modules": 20,
+    "exercises": 57,
+    "exercise_options": 171,
+    "results": 0
+  },
+  "validation": {
+    "integrity_check": "ok",
+    "foreign_key_issues": [],
+    "duplicate_ids": {
+      "students": 0,
+      "modules": 0,
+      "exercises": 0
+    },
+    "invalid_rows": {
+      "students": 0,
+      "modules": 0,
+      "exercises": 0,
+      "exercise_options": 0
+    }
+  },
+  "idempotence": {
+    "before": {
+      "students": 1,
+      "modules": 20,
+      "exercises": 57,
+      "exercise_options": 171,
+      "results": 0
+    },
+    "after": {
+      "students": 1,
+      "modules": 20,
+      "exercises": 57,
+      "exercise_options": 171,
+      "results": 0
+    },
+    "is_idempotent": true
+  }
+}

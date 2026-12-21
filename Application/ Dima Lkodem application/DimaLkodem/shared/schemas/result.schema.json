@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dima-lkodem/result.schema.json",
+  "title": "One result record (one line of results.jsonl) - schema v1",
+  "type": "object",
+  "required": ["schema_version", "result_id", "device_id", "student_id", "exercise_id", "module_id",
+               "selected_answer", "correct_answer", "score", "max_points", "attempt", "completed_at"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "result_id": {"type": "string", "pattern": "^RES-[0-9A-F]{8}-[0-9A-F]{8}-[0-9A-F]{4}$"},
+    "device_id": {"type": "string", "pattern": "^BOX-[0-9A-F]{8}$"},
+    "student_id": {"type": "string", "pattern": "^STU-[0-9A-F]{8}$"},
+    "exercise_id": {"type": "string", "pattern": "^EX-[0-9A-F]{8}$"},
+    "module_id": {"type": "string", "pattern": "^MOD-[0-9A-F]{8}$"},
+    "package_id": {"type": "string", "pattern": "^PKG-[0-9A-F]{8}$"},
+    "selected_answer": {"type": "integer", "minimum": 0, "maximum": 3},
+    "correct_answer": {"type": "integer", "minimum": 0, "maximum": 3},
+    "score": {"type": "integer", "minimum": 0},
+    "max_points": {"type": "integer", "minimum": 1},
+    "attempt": {"type": "integer", "minimum": 1},
+    "completed_at": {"type": "string"},
+    "time_trusted": {"type": "boolean"}
+  }
+}

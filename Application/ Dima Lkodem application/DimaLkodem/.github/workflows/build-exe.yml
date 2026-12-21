@@ -1,0 +1,21 @@
+name: Build Teacher Portal (.exe)
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest teacher_portal/tests -q
+        env: { QT_QPA_PLATFORM: offscreen }
+      - run: >
+          python -m PyInstaller --noconfirm --clean --windowed --name DimaLkodem
+          --add-data "shared/schemas;shared/schemas"
+          --collect-all jsonschema_specifications run_portal.py
+      - uses: actions/upload-artifact@v4
+        with: { name: DimaLkodem-windows, path: dist/DimaLkodem }

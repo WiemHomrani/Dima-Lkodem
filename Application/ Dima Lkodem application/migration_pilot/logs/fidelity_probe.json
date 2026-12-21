@@ -1,0 +1,5423 @@
+{
+  "student": {
+    "legacy": {
+      "id": 3,
+      "first_name": "joud",
+      "last_name": "triki",
+      "grade": "3rd Grade"
+    },
+    "target": {
+      "student_id": "STU-59F4B64D",
+      "display_name": "joud triki",
+      "grade": 3,
+      "class_name": "",
+      "pin_sha256": null,
+      "created_at": "2026-11-04T22:53:15+00:00",
+      "updated_at": "2026-11-04T22:53:15+00:00"
+    }
+  },
+  "modules": [
+    {
+      "legacy_id": 3,
+      "target_id": "MOD-150ECE94",
+      "legacy": {
+        "title": "الحروف والأصوات",
+        "subject": "Arabic",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "الحروف والأصوات",
+        "subject": "arabic",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 4,
+      "target_id": "MOD-33ABAF29",
+      "legacy": {
+        "title": "المفردات",
+        "subject": "Arabic",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Fractions",
+        "subject": "mathematics",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "المفردات",
+          "target": "Fractions"
+        },
+        {
+          "field": "subject",
+          "legacy": "Arabic",
+          "target": "mathematics"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 5,
+      "target_id": "MOD-3BFDE356",
+      "legacy": {
+        "title": "القراءة والفهم",
+        "subject": "Arabic",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Les êtres vivants",
+        "subject": "science",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "القراءة والفهم",
+          "target": "Les êtres vivants"
+        },
+        {
+          "field": "subject",
+          "legacy": "Arabic",
+          "target": "science"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 6,
+      "target_id": "MOD-42AA1A29",
+      "legacy": {
+        "title": "التراكيب والتعبير",
+        "subject": "Arabic",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "التراكيب والتعبير",
+        "subject": "arabic",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 7,
+      "target_id": "MOD-43FB67B8",
+      "legacy": {
+        "title": "Alphabet et phonétique",
+        "subject": "French",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Nature et phénomènes",
+        "subject": "science",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Alphabet et phonétique",
+          "target": "Nature et phénomènes"
+        },
+        {
+          "field": "subject",
+          "legacy": "French",
+          "target": "science"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 8,
+      "target_id": "MOD-635EC8AB",
+      "legacy": {
+        "title": "Vocabulaire",
+        "subject": "French",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Géométrie et mesures",
+        "subject": "mathematics",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Vocabulaire",
+          "target": "Géométrie et mesures"
+        },
+        {
+          "field": "subject",
+          "legacy": "French",
+          "target": "mathematics"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 9,
+      "target_id": "MOD-75FA495C",
+      "legacy": {
+        "title": "Lecture et compréhension",
+        "subject": "French",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Alphabet et phonétique",
+        "subject": "french",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Lecture et compréhension",
+          "target": "Alphabet et phonétique"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 10,
+      "target_id": "MOD-78C39DD4",
+      "legacy": {
+        "title": "Grammaire et conjugaison",
+        "subject": "French",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Vocabulaire",
+        "subject": "french",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Grammaire et conjugaison",
+          "target": "Vocabulaire"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 11,
+      "target_id": "MOD-8573C002",
+      "legacy": {
+        "title": "Addition et soustraction",
+        "subject": "Mathematics",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "القراءة والفهم",
+        "subject": "arabic",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Addition et soustraction",
+          "target": "القراءة والفهم"
+        },
+        {
+          "field": "subject",
+          "legacy": "Mathematics",
+          "target": "arabic"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 12,
+      "target_id": "MOD-861ACA20",
+      "legacy": {
+        "title": "Multiplication et division",
+        "subject": "Mathematics",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Greetings and Expressions",
+        "subject": "english",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Multiplication et division",
+          "target": "Greetings and Expressions"
+        },
+        {
+          "field": "subject",
+          "legacy": "Mathematics",
+          "target": "english"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 13,
+      "target_id": "MOD-8D1258C1",
+      "legacy": {
+        "title": "Fractions",
+        "subject": "Mathematics",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Simple Sentences",
+        "subject": "english",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Fractions",
+          "target": "Simple Sentences"
+        },
+        {
+          "field": "subject",
+          "legacy": "Mathematics",
+          "target": "english"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 14,
+      "target_id": "MOD-9DB4B3CC",
+      "legacy": {
+        "title": "Géométrie et mesures",
+        "subject": "Mathematics",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Addition et soustraction",
+        "subject": "mathematics",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Géométrie et mesures",
+          "target": "Addition et soustraction"
+        },
+        {
+          "field": "subject",
+          "legacy": "Mathematics",
+          "target": "mathematics"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 15,
+      "target_id": "MOD-A386A617",
+      "legacy": {
+        "title": "Le corps humain",
+        "subject": "Science",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Matière et environnement",
+        "subject": "science",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Le corps humain",
+          "target": "Matière et environnement"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 16,
+      "target_id": "MOD-A5E0B236",
+      "legacy": {
+        "title": "Les êtres vivants",
+        "subject": "Science",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Vocabulary",
+        "subject": "english",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Les êtres vivants",
+          "target": "Vocabulary"
+        },
+        {
+          "field": "subject",
+          "legacy": "Science",
+          "target": "english"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 17,
+      "target_id": "MOD-BCCF61E8",
+      "legacy": {
+        "title": "Matière et environnement",
+        "subject": "Science",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "المفردات",
+        "subject": "arabic",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Matière et environnement",
+          "target": "المفردات"
+        },
+        {
+          "field": "subject",
+          "legacy": "Science",
+          "target": "arabic"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 18,
+      "target_id": "MOD-CE6152D2",
+      "legacy": {
+        "title": "Nature et phénomènes",
+        "subject": "Science",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Grammaire et conjugaison",
+        "subject": "french",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Nature et phénomènes",
+          "target": "Grammaire et conjugaison"
+        },
+        {
+          "field": "subject",
+          "legacy": "Science",
+          "target": "french"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 19,
+      "target_id": "MOD-EE7A05A3",
+      "legacy": {
+        "title": "Alphabet and Sounds",
+        "subject": "English",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Le corps humain",
+        "subject": "science",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Alphabet and Sounds",
+          "target": "Le corps humain"
+        },
+        {
+          "field": "subject",
+          "legacy": "English",
+          "target": "science"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 20,
+      "target_id": "MOD-F1912E8B",
+      "legacy": {
+        "title": "Vocabulary",
+        "subject": "English",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Alphabet and Sounds",
+        "subject": "english",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Vocabulary",
+          "target": "Alphabet and Sounds"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 21,
+      "target_id": "MOD-FC954BA3",
+      "legacy": {
+        "title": "Greetings and Expressions",
+        "subject": "English",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Multiplication et division",
+        "subject": "mathematics",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Greetings and Expressions",
+          "target": "Multiplication et division"
+        },
+        {
+          "field": "subject",
+          "legacy": "English",
+          "target": "mathematics"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    },
+    {
+      "legacy_id": 24,
+      "target_id": "MOD-FEBA4DE2",
+      "legacy": {
+        "title": "Simple Sentences",
+        "subject": "English",
+        "grade": "All Grades",
+        "description": "Predefined educational module."
+      },
+      "target": {
+        "title": "Lecture et compréhension",
+        "subject": "french",
+        "grade": 3,
+        "description": "Predefined educational module."
+      },
+      "differences": [
+        {
+          "field": "title",
+          "legacy": "Simple Sentences",
+          "target": "Lecture et compréhension"
+        },
+        {
+          "field": "subject",
+          "legacy": "English",
+          "target": "french"
+        },
+        {
+          "field": "grade",
+          "legacy": "All Grades",
+          "target": 3
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "legacy_id": 1,
+      "legacy_title": "حروف المد",
+      "legacy_question": "أي كلمة تحتوي على حرف المد بالألف؟",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "باب",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "بيت",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "قلم",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": null,
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "كلمة باب تحتوي على حرف المد بالألف.",
+      "target": {
+        "exercise_id": "EX-1A3D6011",
+        "title": "حروف المد",
+        "question": "أي كلمة تحتوي على حرف المد بالألف؟",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": null,
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "كلمة باب تحتوي على حرف المد بالألف."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "باب",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "بيت",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "قلم",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 2,
+      "legacy_title": "الحرف الأول",
+      "legacy_question": "ما الحرف الذي تبدأ به كلمة شمس؟",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "ش",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "س",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "ص",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/arabic/sun.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "كلمة شمس تبدأ بحرف الشين (ش).",
+      "target": {
+        "exercise_id": "EX-58E36E82",
+        "title": "الحرف الأول",
+        "question": "ما الحرف الذي تبدأ به كلمة شمس؟",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/arabic/sun.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "كلمة شمس تبدأ بحرف الشين (ش)."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "ش",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "س",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "ص",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 3,
+      "legacy_title": "الحركات",
+      "legacy_question": "ما الحركة الموجودة على حرف الباء في كلمة بَحْر؟",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "الفتحة",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "الضمة",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "الكسرة",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": null,
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "حرف الباء في كلمة بَحْر يحمل الفتحة.",
+      "target": {
+        "exercise_id": "EX-28B3FBDD",
+        "title": "الحركات",
+        "question": "ما الحركة الموجودة على حرف الباء في كلمة بَحْر؟",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": null,
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "حرف الباء في كلمة بَحْر يحمل الفتحة."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "الفتحة",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "الضمة",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "الكسرة",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 4,
+      "legacy_title": "أسماء الفواكه",
+      "legacy_question": "ما اسم هذه الفاكهة؟",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "تفاحة",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "موزة",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "برتقالة",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/arabic/apple.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "هذه تفاحة، وهي من الفواكه.",
+      "target": {
+        "exercise_id": "EX-F409961C",
+        "title": "أسماء الفواكه",
+        "question": "ما اسم هذه الفاكهة؟",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/arabic/apple.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "هذه تفاحة، وهي من الفواكه."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "تفاحة",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "موزة",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "برتقالة",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 5,
+      "legacy_title": "أسماء الحيوانات",
+      "legacy_question": "أي حيوان يقول مواء؟",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "القطة",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "الكلب",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "الحصان",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/arabic/animals.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "القطة تصدر صوت المواء.",
+      "target": {
+        "exercise_id": "EX-694EDE0F",
+        "title": "أسماء الحيوانات",
+        "question": "أي حيوان يقول مواء؟",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/arabic/animals.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "القطة تصدر صوت المواء."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "القطة",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "الكلب",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "الحصان",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 6,
+      "legacy_title": "أدوات المدرسة",
+      "legacy_question": "بماذا نكتب في الكراس؟",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "بالقلم",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "بالملعقة",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "بالكرة",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/arabic/school_objects.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "نستعمل القلم للكتابة في الكراس.",
+      "target": {
+        "exercise_id": "EX-1FBDFFEC",
+        "title": "أدوات المدرسة",
+        "question": "بماذا نكتب في الكراس؟",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/arabic/school_objects.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "نستعمل القلم للكتابة في الكراس."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "بالقلم",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "بالملعقة",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "بالكرة",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 7,
+      "legacy_title": "فهم الجملة",
+      "legacy_question": "اقرأ الجملة: ذهب أحمد إلى المدرسة. أين ذهب أحمد؟",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "إلى المدرسة",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "إلى السوق",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "إلى الحديقة",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/arabic/school.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "ذهب أحمد إلى المدرسة حسب الجملة.",
+      "target": {
+        "exercise_id": "EX-287C59C5",
+        "title": "فهم الجملة",
+        "question": "اقرأ الجملة: ذهب أحمد إلى المدرسة. أين ذهب أحمد؟",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/arabic/school.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "ذهب أحمد إلى المدرسة حسب الجملة."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "إلى المدرسة",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "إلى السوق",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "إلى الحديقة",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 8,
+      "legacy_title": "فهم النص القصير",
+      "legacy_question": "اقرأ: استيقظت سلمى صباحًا، وغسلت وجهها، ثم تناولت فطورها. ماذا فعلت سلمى بعد الاستيقاظ؟",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "غسلت وجهها",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "ذهبت إلى النوم",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "لعبت بالكرة",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/arabic/morning_routine.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "غسلت سلمى وجهها بعد الاستيقاظ.",
+      "target": {
+        "exercise_id": "EX-0C4C1EBA",
+        "title": "فهم النص القصير",
+        "question": "اقرأ: استيقظت سلمى صباحًا، وغسلت وجهها، ثم تناولت فطورها. ماذا فعلت سلمى بعد الاستيقاظ؟",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/arabic/morning_routine.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "غسلت سلمى وجهها بعد الاستيقاظ."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "غسلت وجهها",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "ذهبت إلى النوم",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "لعبت بالكرة",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 9,
+      "legacy_title": "ترتيب الأحداث",
+      "legacy_question": "ماذا نفعل أولًا عند الاستيقاظ من النوم؟",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "ننهض من السرير",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "نتناول الغداء",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "نذهب إلى النوم",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/arabic/daily_routine.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "أول خطوة في بداية اليوم هي النهوض من السرير.",
+      "target": {
+        "exercise_id": "EX-F7DB4BDF",
+        "title": "ترتيب الأحداث",
+        "question": "ماذا نفعل أولًا عند الاستيقاظ من النوم؟",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/arabic/daily_routine.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "أول خطوة في بداية اليوم هي النهوض من السرير."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "ننهض من السرير",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "نتناول الغداء",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "نذهب إلى النوم",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 10,
+      "legacy_title": "ترتيب الكلمات",
+      "legacy_question": "اختر الترتيب الصحيح: (المدرسة - إلى - ذهب - أحمد)",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "ذهب أحمد إلى المدرسة",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "المدرسة ذهب إلى أحمد",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "إلى المدرسة أحمد ذهب",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/arabic/student_school.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "الترتيب الصحيح هو: ذهب أحمد إلى المدرسة.",
+      "target": {
+        "exercise_id": "EX-A28EC51B",
+        "title": "ترتيب الكلمات",
+        "question": "اختر الترتيب الصحيح: (المدرسة - إلى - ذهب - أحمد)",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/arabic/student_school.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "الترتيب الصحيح هو: ذهب أحمد إلى المدرسة."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "ذهب أحمد إلى المدرسة",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "المدرسة ذهب إلى أحمد",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "إلى المدرسة أحمد ذهب",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 11,
+      "legacy_title": "المذكر والمؤنث",
+      "legacy_question": "ما مؤنث كلمة معلم؟",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "معلمة",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "معلمون",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "تعليم",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/arabic/teacher.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "مؤنث كلمة معلم هو معلمة.",
+      "target": {
+        "exercise_id": "EX-4FDF39D7",
+        "title": "المذكر والمؤنث",
+        "question": "ما مؤنث كلمة معلم؟",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/arabic/teacher.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "مؤنث كلمة معلم هو معلمة."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "معلمة",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "معلمون",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "تعليم",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 12,
+      "legacy_title": "إكمال الجملة",
+      "legacy_question": "أكمل الجملة: تشرب البنت ...",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "الماء",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "الكتاب",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "الحقيبة",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/arabic/girl_drinking.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "تشرب البنت الماء.",
+      "target": {
+        "exercise_id": "EX-BEAC39B5",
+        "title": "إكمال الجملة",
+        "question": "أكمل الجملة: تشرب البنت ...",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/arabic/girl_drinking.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "تشرب البنت الماء."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "الماء",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "الكتاب",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "الحقيبة",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 13,
+      "legacy_title": "Reconnaître une lettre",
+      "legacy_question": "Quelle lettre entends-tu au début du mot « ballon » ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "B",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "P",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "D",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/ball.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Le mot « ballon » commence par la lettre B.",
+      "target": {
+        "exercise_id": "EX-47DF8B06",
+        "title": "Reconnaître une lettre",
+        "question": "Quelle lettre entends-tu au début du mot « ballon » ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/ball.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Le mot « ballon » commence par la lettre B."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "B",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "P",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "D",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 14,
+      "legacy_title": "Les voyelles",
+      "legacy_question": "Laquelle de ces lettres est une voyelle ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "A",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "B",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "T",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/vowels.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "La lettre A est une voyelle. Les autres sont des consonnes.",
+      "target": {
+        "exercise_id": "EX-4D6DE32B",
+        "title": "Les voyelles",
+        "question": "Laquelle de ces lettres est une voyelle ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/vowels.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "La lettre A est une voyelle. Les autres sont des consonnes."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "A",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "B",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "T",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 15,
+      "legacy_title": "Le son OU",
+      "legacy_question": "Dans quel mot entends-tu le son « OU » ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Loup",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Lapin",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Soleil",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/words_ou.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Dans le mot « loup », on entend le son OU.",
+      "target": {
+        "exercise_id": "EX-98AB7A2F",
+        "title": "Le son OU",
+        "question": "Dans quel mot entends-tu le son « OU » ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/words_ou.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Dans le mot « loup », on entend le son OU."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Loup",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Lapin",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Soleil",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 16,
+      "legacy_title": "Les animaux",
+      "legacy_question": "Quel animal miaule ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Le chat",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Le chien",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Le cheval",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/cat.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Le chat miaule.",
+      "target": {
+        "exercise_id": "EX-A537086C",
+        "title": "Les animaux",
+        "question": "Quel animal miaule ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/cat.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Le chat miaule."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Le chat",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Le chien",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Le cheval",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 17,
+      "legacy_title": "Les fruits",
+      "legacy_question": "Quel fruit est jaune et long ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "La banane",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "La fraise",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Le raisin",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/banana.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "La banane est un fruit jaune et allongé.",
+      "target": {
+        "exercise_id": "EX-0014C17D",
+        "title": "Les fruits",
+        "question": "Quel fruit est jaune et long ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/banana.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "La banane est un fruit jaune et allongé."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "La banane",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "La fraise",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Le raisin",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 18,
+      "legacy_title": "Les objets de la classe",
+      "legacy_question": "Avec quoi écrit-on dans le cahier ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Un crayon",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Une cuillère",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Une balle",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/pencil.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "On utilise un crayon pour écrire dans le cahier.",
+      "target": {
+        "exercise_id": "EX-396AD931",
+        "title": "Les objets de la classe",
+        "question": "Avec quoi écrit-on dans le cahier ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/pencil.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "On utilise un crayon pour écrire dans le cahier."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Un crayon",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Une cuillère",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Une balle",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 19,
+      "legacy_title": "Comprendre une phrase",
+      "legacy_question": "Lis la phrase : « Lina va à l'école. » Où va Lina ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "À l'école",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Au marché",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Au jardin",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/school.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "La phrase indique que Lina va à l'école.",
+      "target": {
+        "exercise_id": "EX-4700970F",
+        "title": "Comprendre une phrase",
+        "question": "Lis la phrase : « Lina va à l'école. » Où va Lina ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/school.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "La phrase indique que Lina va à l'école."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "À l'école",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Au marché",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Au jardin",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 20,
+      "legacy_title": "Comprendre un petit texte",
+      "legacy_question": "Lis : « Sami a un petit chien. Il joue avec lui dans le jardin. » Avec qui Sami joue-t-il ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Avec son chien",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Avec son frère",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Avec son chat",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/boy_dog.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Sami joue avec son petit chien.",
+      "target": {
+        "exercise_id": "EX-5C4D6584",
+        "title": "Comprendre un petit texte",
+        "question": "Lis : « Sami a un petit chien. Il joue avec lui dans le jardin. » Avec qui Sami joue-t-il ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/boy_dog.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Sami joue avec son petit chien."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Avec son chien",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Avec son frère",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Avec son chat",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 21,
+      "legacy_title": "Remettre les événements dans l'ordre",
+      "legacy_question": "Le matin, que fait-on généralement avant de prendre le petit-déjeuner ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "On se réveille",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "On va dormir",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "On prend le dîner",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/morning.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "On se réveille avant de prendre le petit-déjeuner.",
+      "target": {
+        "exercise_id": "EX-187B077D",
+        "title": "Remettre les événements dans l'ordre",
+        "question": "Le matin, que fait-on généralement avant de prendre le petit-déjeuner ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/morning.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "On se réveille avant de prendre le petit-déjeuner."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "On se réveille",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "On va dormir",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "On prend le dîner",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 22,
+      "legacy_title": "Le masculin et le féminin",
+      "legacy_question": "Quel est le féminin du mot « un ami » ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Une amie",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Un amis",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Une amies",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/friends.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Le féminin de « un ami » est « une amie ».",
+      "target": {
+        "exercise_id": "EX-FA0E787F",
+        "title": "Le masculin et le féminin",
+        "question": "Quel est le féminin du mot « un ami » ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/friends.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Le féminin de « un ami » est « une amie »."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Une amie",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Un amis",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Une amies",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 23,
+      "legacy_title": "Les pronoms personnels",
+      "legacy_question": "Quel pronom remplace « Marie » ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Elle",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Il",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Nous",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/girl.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Marie est une fille : on utilise le pronom « elle ».",
+      "target": {
+        "exercise_id": "EX-66D14231",
+        "title": "Les pronoms personnels",
+        "question": "Quel pronom remplace « Marie » ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/girl.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Marie est une fille : on utilise le pronom « elle »."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Elle",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Il",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Nous",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 24,
+      "legacy_title": "Le verbe être",
+      "legacy_question": "Complète : « Nous ... à l'école. »",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "sommes",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "êtes",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "sont",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/french/classroom.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Avec « nous », le verbe être se conjugue « nous sommes ».",
+      "target": {
+        "exercise_id": "EX-8D302C21",
+        "title": "Le verbe être",
+        "question": "Complète : « Nous ... à l'école. »",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/french/classroom.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Avec « nous », le verbe être se conjugue « nous sommes »."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "sommes",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "êtes",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "sont",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 25,
+      "legacy_title": "Addition simple",
+      "legacy_question": "Calcule : 24 + 13 = ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "37",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "36",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "38",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/addition.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "24 + 13 = 37.",
+      "target": {
+        "exercise_id": "EX-1DE03E9F",
+        "title": "Addition simple",
+        "question": "Calcule : 24 + 13 = ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/addition.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "24 + 13 = 37."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "37",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "36",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "38",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 26,
+      "legacy_title": "Soustraction simple",
+      "legacy_question": "Calcule : 45 - 12 = ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "33",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "32",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "34",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/subtraction.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "45 - 12 = 33.",
+      "target": {
+        "exercise_id": "EX-81A889BE",
+        "title": "Soustraction simple",
+        "question": "Calcule : 45 - 12 = ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/subtraction.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "45 - 12 = 33."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "33",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "32",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "34",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 27,
+      "legacy_title": "Problème d'addition",
+      "legacy_question": "Lina a 12 billes. Son frère lui donne 8 billes. Combien de billes a-t-elle maintenant ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "20 billes",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "18 billes",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "16 billes",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/marbles.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "12 + 8 = 20 billes.",
+      "target": {
+        "exercise_id": "EX-439E59A9",
+        "title": "Problème d'addition",
+        "question": "Lina a 12 billes. Son frère lui donne 8 billes. Combien de billes a-t-elle maintenant ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/marbles.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "12 + 8 = 20 billes."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "20 billes",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "18 billes",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "16 billes",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 28,
+      "legacy_title": "Multiplication par 2",
+      "legacy_question": "Calcule : 6 × 2 = ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "12",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "10",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "14",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/multiplication.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "6 × 2 = 12.",
+      "target": {
+        "exercise_id": "EX-FA89CA70",
+        "title": "Multiplication par 2",
+        "question": "Calcule : 6 × 2 = ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/multiplication.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "6 × 2 = 12."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "12",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "10",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "14",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 29,
+      "legacy_title": "Multiplication par 5",
+      "legacy_question": "Calcule : 4 × 5 = ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "20",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "15",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "25",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/groups.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "4 × 5 = 20.",
+      "target": {
+        "exercise_id": "EX-9FBF2FEE",
+        "title": "Multiplication par 5",
+        "question": "Calcule : 4 × 5 = ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/groups.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "4 × 5 = 20."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "20",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "15",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "25",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 30,
+      "legacy_title": "Partage équitable",
+      "legacy_question": "On partage 12 bonbons entre 3 enfants. Combien de bonbons chaque enfant reçoit-il ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "4 bonbons",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "3 bonbons",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "6 bonbons",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/candies.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "12 ÷ 3 = 4 bonbons pour chaque enfant.",
+      "target": {
+        "exercise_id": "EX-4B8B1906",
+        "title": "Partage équitable",
+        "question": "On partage 12 bonbons entre 3 enfants. Combien de bonbons chaque enfant reçoit-il ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/candies.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "12 ÷ 3 = 4 bonbons pour chaque enfant."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "4 bonbons",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "3 bonbons",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "6 bonbons",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 31,
+      "legacy_title": "La moitié",
+      "legacy_question": "Une pomme est partagée en deux parties égales. Chaque partie représente :",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "La moitié",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Le quart",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Le tout",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/half_apple.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Une partie sur deux parties égales représente la moitié.",
+      "target": {
+        "exercise_id": "EX-0156081A",
+        "title": "La moitié",
+        "question": "Une pomme est partagée en deux parties égales. Chaque partie représente :",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/half_apple.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Une partie sur deux parties égales représente la moitié."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "La moitié",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Le quart",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Le tout",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 32,
+      "legacy_title": "Le quart",
+      "legacy_question": "Un gâteau est partagé en 4 parts égales. Une seule part représente :",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Un quart",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "La moitié",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Le tout",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/quarter_cake.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Une part parmi quatre parts égales représente un quart.",
+      "target": {
+        "exercise_id": "EX-FD7F35BC",
+        "title": "Le quart",
+        "question": "Un gâteau est partagé en 4 parts égales. Une seule part représente :",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/quarter_cake.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Une part parmi quatre parts égales représente un quart."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Un quart",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "La moitié",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Le tout",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 33,
+      "legacy_title": "Reconnaître une fraction",
+      "legacy_question": "Quelle fraction représente une partie parmi deux parties égales ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "1/2",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "1/3",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "1/4",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/fraction_half.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Une partie sur deux s'écrit 1/2.",
+      "target": {
+        "exercise_id": "EX-FD7A7BDC",
+        "title": "Reconnaître une fraction",
+        "question": "Quelle fraction représente une partie parmi deux parties égales ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/fraction_half.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Une partie sur deux s'écrit 1/2."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "1/2",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "1/3",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "1/4",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 34,
+      "legacy_title": "Reconnaître les formes",
+      "legacy_question": "Quelle forme possède trois côtés ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Le triangle",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Le carré",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Le cercle",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/shapes.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Le triangle possède trois côtés.",
+      "target": {
+        "exercise_id": "EX-871BC6A4",
+        "title": "Reconnaître les formes",
+        "question": "Quelle forme possède trois côtés ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/shapes.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Le triangle possède trois côtés."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Le triangle",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Le carré",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Le cercle",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 35,
+      "legacy_title": "Mesurer une longueur",
+      "legacy_question": "Quel instrument utilise-t-on pour mesurer la longueur d'un crayon ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Une règle graduée",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Une balance",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Une horloge",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/ruler.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "On utilise une règle graduée pour mesurer une longueur.",
+      "target": {
+        "exercise_id": "EX-6F39EF02",
+        "title": "Mesurer une longueur",
+        "question": "Quel instrument utilise-t-on pour mesurer la longueur d'un crayon ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/ruler.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "On utilise une règle graduée pour mesurer une longueur."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Une règle graduée",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Une balance",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Une horloge",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 36,
+      "legacy_title": "Lire l'heure",
+      "legacy_question": "La grande aiguille est sur le 12 et la petite aiguille est sur le 3. Quelle heure est-il ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "3 heures",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "12 heures",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "6 heures",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/mathematics/clock_3.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Quand la grande aiguille est sur 12 et la petite sur 3, il est 3 heures.",
+      "target": {
+        "exercise_id": "EX-1490CDDB",
+        "title": "Lire l'heure",
+        "question": "La grande aiguille est sur le 12 et la petite aiguille est sur le 3. Quelle heure est-il ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/mathematics/clock_3.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Quand la grande aiguille est sur 12 et la petite sur 3, il est 3 heures."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "3 heures",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "12 heures",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "6 heures",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 37,
+      "legacy_title": "Les parties du corps",
+      "legacy_question": "Avec quelle partie du corps voit-on ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Les yeux",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Les oreilles",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Les mains",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/human_body.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Les yeux nous permettent de voir.",
+      "target": {
+        "exercise_id": "EX-65A0BEFF",
+        "title": "Les parties du corps",
+        "question": "Avec quelle partie du corps voit-on ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/human_body.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Les yeux nous permettent de voir."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Les yeux",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Les oreilles",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Les mains",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 38,
+      "legacy_title": "Les cinq sens",
+      "legacy_question": "Quel organe nous permet d'entendre les sons ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "L'oreille",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Le nez",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "La langue",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/ear.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Les oreilles nous permettent d'entendre les sons.",
+      "target": {
+        "exercise_id": "EX-AABF7B92",
+        "title": "Les cinq sens",
+        "question": "Quel organe nous permet d'entendre les sons ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/ear.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Les oreilles nous permettent d'entendre les sons."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "L'oreille",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Le nez",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "La langue",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 39,
+      "legacy_title": "Les habitudes de santé",
+      "legacy_question": "Que faut-il faire avant de manger ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Se laver les mains",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Jouer avec la terre",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Toucher les déchets",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/washing_hands.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Il faut se laver les mains avant de manger pour éviter les microbes.",
+      "target": {
+        "exercise_id": "EX-40442FA8",
+        "title": "Les habitudes de santé",
+        "question": "Que faut-il faire avant de manger ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/washing_hands.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Il faut se laver les mains avant de manger pour éviter les microbes."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Se laver les mains",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Jouer avec la terre",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Toucher les déchets",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 40,
+      "legacy_title": "Les besoins des plantes",
+      "legacy_question": "De quoi une plante a-t-elle besoin pour grandir ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "D'eau et de lumière",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "De plastique",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "De pierres uniquement",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/plant_needs.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Une plante a besoin d'eau, de lumière, d'air et de nutriments pour grandir.",
+      "target": {
+        "exercise_id": "EX-FC515BFE",
+        "title": "Les besoins des plantes",
+        "question": "De quoi une plante a-t-elle besoin pour grandir ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/plant_needs.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Une plante a besoin d'eau, de lumière, d'air et de nutriments pour grandir."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "D'eau et de lumière",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "De plastique",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "De pierres uniquement",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 41,
+      "legacy_title": "Les animaux et leur alimentation",
+      "legacy_question": "Quel animal mange principalement de l'herbe ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "La vache",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Le lion",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Le chat",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/cow.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "La vache est un animal herbivore : elle mange principalement des plantes.",
+      "target": {
+        "exercise_id": "EX-2DFC87A1",
+        "title": "Les animaux et leur alimentation",
+        "question": "Quel animal mange principalement de l'herbe ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/cow.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "La vache est un animal herbivore : elle mange principalement des plantes."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "La vache",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Le lion",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Le chat",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 42,
+      "legacy_title": "Le cycle de vie d'une plante",
+      "legacy_question": "Que devient une graine lorsqu'elle germe ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Une jeune plante",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Un animal",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Une pierre",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/seed_germination.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Avec de bonnes conditions, une graine germe et donne naissance à une jeune plante.",
+      "target": {
+        "exercise_id": "EX-39E49883",
+        "title": "Le cycle de vie d'une plante",
+        "question": "Que devient une graine lorsqu'elle germe ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/seed_germination.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Avec de bonnes conditions, une graine germe et donne naissance à une jeune plante."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Une jeune plante",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Un animal",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Une pierre",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 43,
+      "legacy_title": "Les états de l'eau",
+      "legacy_question": "Sous quelle forme trouve-t-on l'eau dans un glaçon ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Solide",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Liquide",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Gazeuse",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/ice_cube.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Dans un glaçon, l'eau est à l'état solide.",
+      "target": {
+        "exercise_id": "EX-8AD31197",
+        "title": "Les états de l'eau",
+        "question": "Sous quelle forme trouve-t-on l'eau dans un glaçon ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/ice_cube.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Dans un glaçon, l'eau est à l'état solide."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Solide",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Liquide",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Gazeuse",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 44,
+      "legacy_title": "Le tri des déchets",
+      "legacy_question": "Dans quelle poubelle doit-on mettre une bouteille en plastique ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Dans la poubelle de recyclage adaptée",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Dans la rue",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Dans la nature",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/plastic_bottle.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Les bouteilles en plastique doivent être déposées dans un bac de collecte adapté au recyclage.",
+      "target": {
+        "exercise_id": "EX-5C90078B",
+        "title": "Le tri des déchets",
+        "question": "Dans quelle poubelle doit-on mettre une bouteille en plastique ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/plastic_bottle.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Les bouteilles en plastique doivent être déposées dans un bac de collecte adapté au recyclage."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Dans la poubelle de recyclage adaptée",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Dans la rue",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Dans la nature",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 45,
+      "legacy_title": "Protéger l'environnement",
+      "legacy_question": "Quel geste aide à protéger l'environnement ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Planter un arbre",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Jeter les déchets dans la rivière",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Gaspiller l'eau",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/planting_tree.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Planter des arbres aide à préserver la nature et à améliorer la qualité de l'air.",
+      "target": {
+        "exercise_id": "EX-C01930FA",
+        "title": "Protéger l'environnement",
+        "question": "Quel geste aide à protéger l'environnement ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/planting_tree.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Planter des arbres aide à préserver la nature et à améliorer la qualité de l'air."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Planter un arbre",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Jeter les déchets dans la rivière",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Gaspiller l'eau",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 46,
+      "legacy_title": "Les saisons",
+      "legacy_question": "Quelle saison vient après l'été ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "L'automne",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Le printemps",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "L'hiver",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/seasons.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "L'ordre des saisons est : printemps, été, automne et hiver.",
+      "target": {
+        "exercise_id": "EX-8A2B1AD8",
+        "title": "Les saisons",
+        "question": "Quelle saison vient après l'été ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/seasons.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "L'ordre des saisons est : printemps, été, automne et hiver."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "L'automne",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Le printemps",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "L'hiver",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 47,
+      "legacy_title": "Le cycle de l'eau",
+      "legacy_question": "Que se passe-t-il lorsque l'eau des nuages tombe sur la terre ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Il pleut",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Il neige toujours",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Le soleil disparaît",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/rain.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "La pluie est une forme de précipitation : l'eau tombe des nuages vers la terre.",
+      "target": {
+        "exercise_id": "EX-64DC414A",
+        "title": "Le cycle de l'eau",
+        "question": "Que se passe-t-il lorsque l'eau des nuages tombe sur la terre ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/rain.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "La pluie est une forme de précipitation : l'eau tombe des nuages vers la terre."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Il pleut",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Il neige toujours",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Le soleil disparaît",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 48,
+      "legacy_title": "Le jour et la nuit",
+      "legacy_question": "Pourquoi fait-il jour dans une partie de la Terre ?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Parce que cette partie est éclairée par le Soleil",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Parce que la Lune éclaire toute la Terre",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Parce que les étoiles produisent la lumière du jour",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/science/day_night.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "La partie de la Terre tournée vers le Soleil reçoit sa lumière : c'est le jour.",
+      "target": {
+        "exercise_id": "EX-6B78CFCF",
+        "title": "Le jour et la nuit",
+        "question": "Pourquoi fait-il jour dans une partie de la Terre ?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/science/day_night.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "La partie de la Terre tournée vers le Soleil reçoit sa lumière : c'est le jour."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Parce que cette partie est éclairée par le Soleil",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Parce que la Lune éclaire toute la Terre",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Parce que les étoiles produisent la lumière du jour",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 49,
+      "legacy_title": "Recognize a letter",
+      "legacy_question": "Which letter comes after A?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "B",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "C",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "D",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/english/letter_b.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "The letter B comes after A in the English alphabet.",
+      "target": {
+        "exercise_id": "EX-67E1AFEB",
+        "title": "Recognize a letter",
+        "question": "Which letter comes after A?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/english/letter_b.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "The letter B comes after A in the English alphabet."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "B",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "C",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "D",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 50,
+      "legacy_title": "The vowels",
+      "legacy_question": "Which of these letters is a vowel?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "A",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "B",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "T",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/english/vowels.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "The five vowels in English are A, E, I, O and U.",
+      "target": {
+        "exercise_id": "EX-DDF3E7E0",
+        "title": "The vowels",
+        "question": "Which of these letters is a vowel?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/english/vowels.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "The five vowels in English are A, E, I, O and U."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "A",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "B",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "T",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 51,
+      "legacy_title": "The sound of letter B",
+      "legacy_question": "Which word begins with the sound B?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Ball",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Apple",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Cat",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/english/ball.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "Ball begins with the letter B and its sound.",
+      "target": {
+        "exercise_id": "EX-837F9D81",
+        "title": "The sound of letter B",
+        "question": "Which word begins with the sound B?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/english/ball.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "Ball begins with the letter B and its sound."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Ball",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Apple",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Cat",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 52,
+      "legacy_title": "Names of animals",
+      "legacy_question": "Which animal says 'meow'?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Cat",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Dog",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Cow",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/english/cat.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "A cat says 'meow'.",
+      "target": {
+        "exercise_id": "EX-D0A73CFB",
+        "title": "Names of animals",
+        "question": "Which animal says 'meow'?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/english/cat.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "A cat says 'meow'."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Cat",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Dog",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Cow",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 53,
+      "legacy_title": "Names of fruits",
+      "legacy_question": "Which fruit is yellow?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Banana",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Strawberry",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Grape",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/english/banana.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "A banana is usually yellow when it is ripe.",
+      "target": {
+        "exercise_id": "EX-B9AD19D9",
+        "title": "Names of fruits",
+        "question": "Which fruit is yellow?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/english/banana.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "A banana is usually yellow when it is ripe."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Banana",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Strawberry",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Grape",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 54,
+      "legacy_title": "Classroom objects",
+      "legacy_question": "What do we use to write in a notebook?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Pencil",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Chair",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Bag",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/english/pencil.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "We use a pencil to write in a notebook.",
+      "target": {
+        "exercise_id": "EX-30547959",
+        "title": "Classroom objects",
+        "question": "What do we use to write in a notebook?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/english/pencil.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "We use a pencil to write in a notebook."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Pencil",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Chair",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Bag",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 55,
+      "legacy_title": "Greetings",
+      "legacy_question": "What do you say when you meet someone in the morning?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Good morning!",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Good night!",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Goodbye!",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/english/good_morning.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "We say 'Good morning!' when we meet someone in the morning.",
+      "target": {
+        "exercise_id": "EX-9B6FB3C4",
+        "title": "Greetings",
+        "question": "What do you say when you meet someone in the morning?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/english/good_morning.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "We say 'Good morning!' when we meet someone in the morning."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Good morning!",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Good night!",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Goodbye!",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 56,
+      "legacy_title": "Saying thank you",
+      "legacy_question": "What do you say when someone helps you?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "Thank you!",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "Sorry!",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "Goodbye!",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/english/thank_you.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "We say 'Thank you!' to show that we are grateful.",
+      "target": {
+        "exercise_id": "EX-40FC428B",
+        "title": "Saying thank you",
+        "question": "What do you say when someone helps you?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/english/thank_you.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "We say 'Thank you!' to show that we are grateful."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "Thank you!",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "Sorry!",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "Goodbye!",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    },
+    {
+      "legacy_id": 57,
+      "legacy_title": "Introducing yourself",
+      "legacy_question": "How do you introduce yourself?",
+      "legacy_type": "multiple_choice",
+      "legacy_points": 1,
+      "legacy_correct_index": 0,
+      "legacy_options": [
+        {
+          "option_order": 0,
+          "text": "My name is Sara.",
+          "is_correct": true,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 1,
+          "text": "I am fine, thank you.",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        },
+        {
+          "option_order": 2,
+          "text": "See you later!",
+          "is_correct": false,
+          "image_path": null,
+          "audio_path": null
+        }
+      ],
+      "legacy_image_path": "images/english/my_name_is.png",
+      "legacy_audio_question_path": null,
+      "legacy_audio_feedback_path": null,
+      "legacy_explanation": "You can introduce yourself by saying 'My name is...' followed by your name.",
+      "target": {
+        "exercise_id": "EX-1851F35A",
+        "title": "Introducing yourself",
+        "question": "How do you introduce yourself?",
+        "type": "mcq_single",
+        "points": 1,
+        "correct_answer": 0,
+        "image_path": "images/english/my_name_is.png",
+        "question_audio": null,
+        "feedback_correct_audio": null,
+        "feedback_wrong_audio": null,
+        "explanation": "You can introduce yourself by saying 'My name is...' followed by your name."
+      },
+      "target_correct_index": 0,
+      "target_options": [
+        {
+          "idx": 0,
+          "text": "My name is Sara.",
+          "audio_path": null
+        },
+        {
+          "idx": 1,
+          "text": "I am fine, thank you.",
+          "audio_path": null
+        },
+        {
+          "idx": 2,
+          "text": "See you later!",
+          "audio_path": null
+        }
+      ],
+      "differences": [
+        {
+          "field": "type",
+          "legacy": "multiple_choice",
+          "target": "mcq_single"
+        }
+      ]
+    }
+  ],
+  "media": {
+    "legacy_paths": [
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/arabic/sun.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/arabic/apple.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/arabic/animals.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/arabic/school_objects.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/arabic/school.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/arabic/morning_routine.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/arabic/daily_routine.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/arabic/student_school.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/arabic/teacher.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/arabic/girl_drinking.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/ball.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/vowels.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/words_ou.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/cat.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/banana.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/pencil.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/school.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/boy_dog.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/morning.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/friends.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/girl.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/french/classroom.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/addition.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/subtraction.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/marbles.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/multiplication.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/groups.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/candies.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/half_apple.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/quarter_cake.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/fraction_half.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/shapes.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/ruler.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/mathematics/clock_3.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/human_body.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/ear.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/washing_hands.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/plant_needs.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/cow.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/seed_germination.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/ice_cube.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/plastic_bottle.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/planting_tree.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/seasons.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/rain.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/science/day_night.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/english/letter_b.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/english/vowels.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/english/ball.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/english/cat.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/english/banana.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/english/pencil.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/english/good_morning.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/english/thank_you.png"
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "value": "images/english/my_name_is.png"
+      }
+    ],
+    "disk_checks": [
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/arabic/sun.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/arabic/apple.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/arabic/animals.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/arabic/school_objects.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/arabic/school.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/arabic/morning_routine.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/arabic/daily_routine.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/arabic/student_school.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/arabic/teacher.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/arabic/girl_drinking.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/ball.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/vowels.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/words_ou.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/cat.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/banana.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/pencil.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/school.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/boy_dog.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/morning.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/friends.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/girl.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/french/classroom.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/addition.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/subtraction.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/marbles.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/multiplication.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/groups.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/candies.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/half_apple.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/quarter_cake.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/fraction_half.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/shapes.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/ruler.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/mathematics/clock_3.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/human_body.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/ear.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/washing_hands.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/plant_needs.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/cow.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/seed_germination.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/ice_cube.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/plastic_bottle.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/planting_tree.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/seasons.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/rain.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/science/day_night.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/english/letter_b.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/english/vowels.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/english/ball.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/english/cat.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/english/banana.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/english/pencil.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/english/good_morning.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/english/thank_you.png",
+        "exists_on_disk": false
+      },
+      {
+        "table": "exercises",
+        "column": "image_path",
+        "path": "images/english/my_name_is.png",
+        "exists_on_disk": false
+      }
+    ]
+  },
+  "json": {
+    "exercise_count": 0,
+    "legacy_count": 57,
+    "result": {
+      "delta": 57,
+      "reference_source": "legacy SQLite copy"
+    }
+  }
+}
